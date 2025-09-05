@@ -1,0 +1,171 @@
+[
+    {
+        "id": "dev-001",
+        "name": "Alpha Gateway",
+        "lat": 51.5074,
+        "lon": -0.1278,
+        "model": "advanced",
+        "status": "on",
+        "iconUrl": "/images/red/advanced.png",
+        "iconShadowUrl": "/images/shadow.png",
+        "draggable": true,
+        "children": [
+            { "id": "dev-001-c1", "name": "Alpha Sensor A", "offsetMeters": 55, "bearingDeg": 30, "status": "on" },
+            { "id": "dev-001-c2", "name": "Alpha Sensor B", "offsetMeters": 55, "bearingDeg": 150, "status": "off" },
+            { "id": "dev-001-c3", "name": "Alpha Sensor C", "offsetMeters": 55, "bearingDeg": 270, "status": "on" }
+        ]
+    },
+    {
+        "id": "dev-002",
+        "name": "Baker Beacon",
+        "lat": 51.513,
+        "lon": -0.088,
+        "model": "basic",
+        "status": "on",
+        "iconUrl": "/images/blue3/basic.png",
+        "iconShadowUrl": "/images/shadow.png"
+    },
+    {
+        "id": "dev-003",
+        "name": "Camden Node",
+        "lat": 51.541,
+        "lon": -0.143,
+        "model": "special",
+        "status": "off",
+        "iconUrl": "/images/blue3/special.png",
+        "iconShadowUrl": "/images/shadow.png",
+        "children": [
+            { "id": "dev-003-c1", "name": "Camden Child 1", "offsetMeters": 24, "bearingDeg": 60, "status": "on" },
+            { "id": "dev-003-c2", "name": "Camden Child 2", "offsetMeters": 24, "bearingDeg": 200, "status": "off" }
+        ]
+    },
+    {
+        "id": "dev-004",
+        "name": "Docklands Hub",
+        "lat": 51.507,
+        "lon": -0.02,
+        "model": "advanced",
+        "status": "on",
+        "iconUrl": "/images/blue3/advanced.png",
+        "iconShadowUrl": "/images/shadow.png"
+    },
+    {
+        "id": "dev-005",
+        "name": "Ealing Relay",
+        "lat": 51.513,
+        "lon": -0.301,
+        "model": "basic",
+        "status": "off",
+        "iconUrl": "/images/blue3/basic.png",
+        "iconShadowUrl": "/images/shadow.png"
+    },
+    {
+        "id": "dev-006",
+        "name": "Finsbury Switch",
+        "lat": 51.532,
+        "lon": -0.105,
+        "model": "special",
+        "status": "on",
+        "iconUrl": "/images/blue3/special.png",
+        "iconShadowUrl": "/images/shadow.png"
+    },
+    {
+        "id": "dev-007",
+        "name": "Greenwich Unit",
+        "lat": 51.482,
+        "lon": 0.005,
+        "model": "advanced",
+        "status": "off",
+        "iconUrl": "/images/blue3/advanced.png",
+        "iconShadowUrl": "/images/shadow.png"
+    },
+    {
+        "id": "dev-008",
+        "name": "Hammersmith Link",
+        "lat": 51.493,
+        "lon": -0.228,
+        "model": "basic",
+        "status": "on",
+        "iconUrl": "/images/blue3/basic.png",
+        "iconShadowUrl": "/images/shadow.png"
+    },
+    {
+        "id": "dev-009",
+        "name": "Islington Probe",
+        "lat": 51.547,
+        "lon": -0.102,
+        "model": "special",
+        "status": "on",
+        "iconUrl": "/images/blue3/special.png",
+        "iconShadowUrl": "/images/shadow.png"
+    },
+    {
+        "id": "dev-010",
+        "name": "Kensington Edge",
+        "lat": 51.501,
+        "lon": -0.193,
+        "model": "advanced",
+        "status": "on",
+        "iconUrl": "/images/blue3/advanced.png",
+        "iconShadowUrl": "/images/shadow.png"
+    },
+    {
+        "id": "dev-011",
+        "name": "Lewisham Node",
+        "lat": 51.456,
+        "lon": -0.019,
+        "model": "basic",
+        "status": "off",
+        "iconUrl": "/images/blue3/basic.png",
+        "iconShadowUrl": "/images/shadow.png"
+    },
+    {
+        "id": "dev-012",
+        "name": "Merton Anchor",
+        "lat": 51.414,
+        "lon": -0.196,
+        "model": "advanced",
+        "status": "on",
+        "iconUrl": "/images/blue3/advanced.png",
+        "iconShadowUrl": "/images/shadow.png"
+    },
+    {
+        "id": "dev-013",
+        "name": "Newham Station",
+        "lat": 51.533,
+        "lon": 0.035,
+        "model": "special",
+        "status": "off","iconUrl": "/images/blue3/special.png",
+        "iconShadowUrl": "/images/shadow.png"
+    },
+    {
+        "id": "dev-014",
+        "name": "Orpington Gate",
+        "lat": 51.373,
+        "lon": 0.099,
+        "model": "basic",
+        "status": "on",
+        "iconUrl": "/images/blue3/basic.png",
+        "iconShadowUrl": "/images/shadow.png"
+    },
+    {
+        "id": "dev-015",
+        "name": "Paddington Hub",
+        "lat": 51.515,
+        "lon": -0.176,
+        "model": "advanced",
+        "status": "off",
+        "iconUrl": "/images/blue3/advanced.png",
+        "iconShadowUrl": "/images/shadow.png"
+    },
+    {
+        "id": "dev-016",
+        "name": "Queen’s Park Sensor",
+        "lat": 51.534,
+        "lon": -0.204,
+        "model": "basic",
+        "status": "on",
+        "iconUrl": "/images/blue3/basic.png",
+        "iconShadowUrl": "/images/shadow.png"
+    }
+]
